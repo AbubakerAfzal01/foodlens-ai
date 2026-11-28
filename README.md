@@ -445,14 +445,28 @@ FoodLens AI provides informational dietary guidance. Its results have important 
 
 **Disclaimer:** FoodLens AI does not replace official Halal or Kosher certification, medical advice, or professional dietary guidance. Individuals with serious allergies should always verify product packaging and consult qualified healthcare professionals.
 
-## Team
-
+## 👥 Team
+ 
 Developed collaboratively for the **Global AI Builder's Challenge 2026**.
-
-| Contributor | Contribution |
-|---|---|
-| [Abubaker Afzal](https://github.com/AbubakerAfzal01) | Project management, testing, and backend development. |
-| [Sania Amjad](https://github.com/saniaamjad4433-collab) | Frontend development. |
+ 
+<table>
+  <tr>
+    <td align="center" width="260">
+      <a href="https://github.com/AbubakerAfzal01">
+        <img src="https://github.com/AbubakerAfzal01.png?size=120" width="96" alt="Abubaker Afzal" style="border-radius:50%"><br>
+        <b>Abubaker Afzal</b>
+      </a><br>
+      <sub>Project management, testing &amp; backend development</sub>
+    </td>
+    <td align="center" width="260">
+      <a href="https://github.com/saniaamjad4433-collab">
+        <img src="https://github.com/saniaamjad4433-collab.png?size=120" width="96" alt="Sania Amjad" style="border-radius:50%"><br>
+        <b>Sania Amjad</b>
+      </a><br>
+      <sub>Frontend development</sub>
+    </td>
+  </tr>
+</table>
 
 ## Acknowledgements
 
